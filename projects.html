@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &amp; Artifacts | Al John Camaya — CCCS 101 E-Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">AJC<span>.</span>Portfolio</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="domains.html">Domains</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Curated Artifact Gallery</h1>
+    <p>
+      Below are six selected artifacts from my CCCS 101 laboratory work, illustrating my growth in computational thinking, systems operations, and network security.
+    </p>
+
+    <!-- SECTION 1: COMPUTATIONAL THINKING -->
+    <section id="computational-thinking" aria-labelledby="ct-heading">
+      <h2 id="ct-heading">Computational Thinking</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Artifact 1: Student Grade Classification Flowchart</h3>
+          <p class="artifact-meta">Lab Activity 02 • Flowchart Diagram • Logic Decomposition &amp; Branching</p>
+          <figure>
+            <img
+              src="assets/images/grade-flowchart.webp"
+              alt="Flowchart showing input of numeric score, decision diamonds checking ranges from 75 to 100, and output of passing or failing remark"
+              width="900"
+              height="600"
+            >
+            <figcaption>Control flow diagram mapping conditional branches before writing program code.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I designed a structured flowchart modeling how an academic grading system validates score boundaries and assigns pass or remediation remarks.</p>
+          <p><strong>What I learned:</strong> Visualizing edge cases like boundary scores (74.9 vs. 75.0) in a flowchart prevents logical bugs before implementation begins.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artifact 2: Linear Search &amp; Threshold Counter Algorithm</h3>
+          <p class="artifact-meta">Lab Activity 03 • Structured Pseudocode • Iteration &amp; Conditionals</p>
+          <pre><code>ALGORITHM CountPassingScores(scores[], n)
+  SET passCount &lt;- 0
+  FOR i &lt;- 0 TO n - 1 DO
+    IF scores[i] &gt;= 75 AND scores[i] &lt;= 100 THEN
+      passCount &lt;- passCount + 1
+    END IF
+  END FOR
+  RETURN passCount
+END ALGORITHM</code></pre>
+          <p><strong>What I did:</strong> I wrote unambiguous pseudocode that iterates through an array of exam scores, validates inputs within 0–100, and counts passing marks.</p>
+          <p><strong>What I learned:</strong> Combining compound boolean conditions with clear loop bounds ensures predictable time complexity and prevents out-of-range data errors.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SYSTEMS & CLI -->
+    <section id="systems-cli" aria-labelledby="sys-heading" style="margin-top: 2.5rem;">
+      <h2 id="sys-heading">Systems &amp; Command-Line Operations</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Artifact 3: Automated Project Scaffolding via CLI</h3>
+          <p class="artifact-meta">Lab Activity 05 • Bash / Terminal • File System Navigation &amp; Automation</p>
+          <figure>
+            <img
+              src="assets/images/cli-directory-tree.webp"
+              alt="Terminal screenshot showing mkdir, touch, and tree commands generating a clean web project folder structure"
+              width="900"
+              height="540"
+            >
+            <figcaption>Terminal execution creating nested project folders and verifying permissions.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I used relative paths, `mkdir -p`, and redirection commands in the terminal to scaffold and audit a multi-folder web directory without a GUI.</p>
+          <p><strong>What I learned:</strong> Command-line fluency dramatically speeds up repetitive setup tasks and reveals how operating systems resolve relative file paths.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artifact 4: Number System &amp; Binary Conversion Worksheet</h3>
+          <p class="artifact-meta">Lab Activity 04 • Data Representation • Binary, Hexadecimal &amp; ASCII</p>
+          <pre><code>// Conversion Trace: Decimal 202 to Binary &amp; Hex
+202 / 2 = 101 R 0
+101 / 2 =  50 R 1
+ 50 / 2 =  25 R 0
+ 25 / 2 =  12 R 1
+ 12 / 2 =   6 R 0
+  6 / 2 =   3 R 0
+  3 / 2 =   1 R 1
+  1 / 2 =   0 R 1
+Binary (8-bit): 11001010_2
+Hexadecimal:    CA_16 (1100 = C, 1010 = A)</code></pre>
+          <p><strong>What I did:</strong> I performed manual base conversions between decimal, 8-bit binary, and hexadecimal to trace how hardware registers store integers and color codes.</p>
+          <p><strong>What I learned:</strong> Grouping binary digits into nibbles of four makes translating low-level machine data into readable hexadecimal values fast and error-free.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NETWORKING & SECURITY -->
+    <section id="networking-security" aria-labelledby="net-heading" style="margin-top: 2.5rem;">
+      <h2 id="net-heading">Networking &amp; Security</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Artifact 5: Local Network Diagnostic &amp; DNS Trace</h3>
+          <p class="artifact-meta">Lab Activity 07 • Network Utilities • IPv4, Ping &amp; Traceroute</p>
+          <figure>
+            <img
+              src="assets/images/network-diagnostics.webp"
+              alt="Terminal output showing ping latency statistics and nslookup DNS resolution records for an educational domain"
+              width="900"
+              height="540"
+            >
+            <figcaption>Packet round-trip time and DNS A-record resolution tested from the workstation.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I ran `ping`, `nslookup`, and `tracert` to inspect how a local workstation resolves domain names and routes packets across gateways.</p>
+          <p><strong>What I learned:</strong> Separating DNS resolution failures from physical link latency is the key to systematically troubleshooting connectivity issues.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artifact 6: Phishing &amp; Authentication Threat Audit</h3>
+          <p class="artifact-meta">Lab Activity 08 • Cybersecurity Fundamentals • Threat Analysis &amp; MFA</p>
+          <figure>
+            <img
+              src="assets/images/security-audit-checklist.webp"
+              alt="Annotated comparison chart highlighting spoofed sender domains, urgent social engineering cues, and HTTPS certificate verification"
+              width="900"
+              height="540"
+            >
+            <figcaption>Red-flag indicators identified during the simulated phishing header inspection lab.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I audited sample email headers and login URLs for domain spoofing and evaluated how multi-factor authentication mitigates credential theft.</p>
+          <p><strong>What I learned:</strong> Technical defenses like HTTPS and MFA are strongest when paired with user verification of exact domain spelling before entering credentials.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Al John Camaya • CCCS 101 Introduction to Computing (BSCS 1A)</p>
+  </footer>
+</body>
+</html>

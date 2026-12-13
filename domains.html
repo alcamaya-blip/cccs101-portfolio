@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computing Domains | Al John Camaya — CCCS 101 E-Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">AJC<span>.</span>Portfolio</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Computing Across Domains &amp; Community Needs</h1>
+
+    <!-- C1: APPLIED FIELDS -->
+    <section id="applied-fields" aria-labelledby="fields-heading">
+      <h2 id="fields-heading">Computing in Applied Fields</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Disaster Risk Reduction &amp; Early Warning</h3>
+          <p>
+            <strong>What computing does:</strong> Automated weather stations, Geographic Information Systems (GIS), and mobile SMS alert gateways collect rainfall and seismic telemetry in real time to map hazard zones and broadcast evacuation advisories.
+          </p>
+          <p>
+            <strong>Why it matters here:</strong> In typhoon- and volcano-prone provinces like Albay, accurate predictive modeling and rapid alert delivery give coastal and upland barangays critical hours to evacuate safely before roads become impassable.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Precision Agriculture &amp; Supply Chains</h3>
+          <p>
+            <strong>What computing does:</strong> Soil moisture sensors, satellite crop-health analytics, and mobile market-price databases help farmers optimize irrigation schedules and connect directly with regional buyers.
+          </p>
+          <p>
+            <strong>Why it matters here:</strong> Smallholder farmers in agricultural municipalities face unpredictable weather and middleman pricing; accessible data tools reduce crop losses and improve household farm income.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- C2 & C3: EMERGING TECHNOLOGY & ACCESSIBLE TABLE -->
+    <section id="emerging-tech" class="section-spaced" aria-labelledby="tech-heading">
+      <h2 id="tech-heading">Emerging Technology: Edge AI &amp; IoT Environmental Sensors</h2>
+      <p>
+        Edge Artificial Intelligence (Edge AI) combines Internet of Things (IoT) sensors with lightweight machine learning models that run directly on local microcontrollers rather than waiting for distant cloud servers. By processing camera, water-level, or acoustic data right where it is collected, these devices make split-second decisions even when internet connectivity drops. In rural and coastal communities, Edge AI enables continuous flood monitoring and infrastructure inspection using low-power, solar-assisted hardware.
+      </p>
+
+      <div class="table-region" tabindex="0" role="region" aria-labelledby="table-caption">
+        <table>
+          <caption id="table-caption">Benefit and Risk Assessment of Edge AI Environmental Monitoring</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dimension</th>
+              <th scope="col">Impact Description</th>
+              <th scope="col">Operational Implication</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Key Benefit: Offline Resilience</th>
+              <td>Local anomaly detection triggers flood sirens immediately without relying on cellular data towers that often fail during typhoons.</td>
+              <td>Protects life and property during severe weather blackouts when cloud-only systems go offline.</td>
+            </tr>
+            <tr>
+              <th scope="row">Key Risk: Sensor Drift &amp; Maintenance</th>
+              <td>Exposure to saltwater humidity, debris, and power fluctuations can degrade sensor accuracy and cause false alarms or missed alerts.</td>
+              <td>Requires scheduled hardware calibration, weatherproof enclosures, and trained local technicians.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- C4: LOCAL TECHNOLOGY NEED -->
+    <section id="local-needs" class="section-spaced" aria-labelledby="local-heading">
+      <h2 id="local-heading">Local Technology Need: Barangay Evacuation &amp; Relief Registry</h2>
+      <div class="card">
+        <h3>The need</h3>
+        <p>
+          During typhoon evacuations, barangay officials frequently record evacuee headcounts, medical needs, and relief pack distributions on paper logbooks, causing slow consolidation at the municipal level and duplicated or delayed aid.
+        </p>
+
+        <h3>Who is affected</h3>
+        <p>
+          Displaced families staying in school evacuation centers, vulnerable residents requiring maintenance medication, and barangay disaster response volunteers who must compile reports under pressure.
+        </p>
+
+        <h3>A computing solution</h3>
+        <p>
+          An offline-first progressive web application (PWA) that runs on smartphones or tablets using local browser storage, allowing volunteers to scan household QR passes and automatically sync totals once network connectivity returns.
+        </p>
+
+        <h3>A risk to manage</h3>
+        <p>
+          Protecting evacuees' personal and health information requires strict role-based access, encrypted local storage, and automatic data purging after disaster recovery so sensitive household records are never exposed.
+        </p>
+      </div>
+    </section>
+
+    <!-- C5: CREDIBLE SOURCES SIDEBAR -->
+    <aside class="sidebar-box" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">References &amp; Credible Sources</h2>
+      <ul>
+        <li>
+          Philippine Atmospheric, Geophysical and Astronomical Services Administration (PAGASA). <cite><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">Official Weather &amp; Flood Forecasting Services</a></cite>.
+        </li>
+        <li>
+          National Institute of Standards and Technology (NIST). <cite><a href="https://www.nist.gov/itl/applied-cybersecurity/nice" target="_blank" rel="noopener noreferrer">Cybersecurity &amp; IoT Device Security Guidelines</a></cite>.
+        </li>
+        <li>
+          World Wide Web Consortium (W3C). <cite><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer">Web Content Accessibility Guidelines (WCAG) 2.2</a></cite>.
+        </li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Al John Camaya • CCCS 101 Introduction to Computing (BSCS 1A)</p>
+  </footer>
+</body>
+</html>
